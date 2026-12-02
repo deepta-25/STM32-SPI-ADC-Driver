@@ -30,3 +30,14 @@ LSB = Vref / 4096. Estimated voltage = code × LSB (ideal bin lower edge). At 3.
 
 ## Validation scope
 Host mock test suite and HAL integration example. Target firmware build and physical timing verification are separate steps.
+
+## Host unit test results
+
+Executed using OnlineGDB C compiler on 2 December 2026.
+
+```text
+All ADC tests passed
+Program finished with exit code 0
+```
+
+The test suite exercises all 4096 ADC codes and voltage conversions, malformed frames, mock transport failure, a null device argument and zero reference voltage. The reported execution completed successfully. STM32 target compilation remains a separate validation step.
